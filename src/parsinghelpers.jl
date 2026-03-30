@@ -1,6 +1,6 @@
 # Functions that convert between r, c, v and r, c|v, 1 style Associative Arrays
 
-function col2type(A,splitSep)
+function col2type(A,splitSep="|")
   # Inverse of val2col (see below for more info) 
   r,c,v = find(A)
   cType, cVal = SplitStr(c,splitSep)
@@ -8,7 +8,7 @@ function col2type(A,splitSep)
 
 end
 
-function val2col(A::Assoc,splitSep)
+function val2col(A::Assoc,splitSep="|")
   #val2col: Append associative array values to column keys; inverse of col2type. 
   #Associative array user function.
   #  Usage:
